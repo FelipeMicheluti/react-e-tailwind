@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
-import Card from '../components/Card';
+import {Card} from '../components/Card';
 
-// Componente reutilizável para os campos do formulário
-const FormField = ({ id, label, type, name, value, onChange, onBlur, error }) => (
+
+export const FormField = ({ id, label, type, name, value, onChange, onBlur, error }) => (
     <div>
         <label htmlFor={id} className="block text-sm font-medium text-gray-700 mb-1">
             {label}
@@ -162,4 +162,3 @@ const SettingsPage = () => {
   );
 };
 
-export default SettingsPage;

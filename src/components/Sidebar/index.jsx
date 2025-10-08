@@ -17,7 +17,7 @@ const NavItem = ({ to, children }) => (
   </NavLink>
 );
 
-const Sidebar = () => {
+export const Sidebar = () => {
   return (
     <aside className="bg-white w-20 flex-shrink-0 flex flex-col items-center py-4 space-y-6 border-r border-gray-200">
       <div className="w-10 h-10 bg-gray-200 rounded-full mb-4"></div>
@@ -29,5 +29,3 @@ const Sidebar = () => {
     </aside>
   );
 };
-
-export default Sidebar;

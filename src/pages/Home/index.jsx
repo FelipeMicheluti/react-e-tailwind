@@ -1,8 +1,8 @@
-import React from 'react';
-import Card from '../components/Card';
-import { CalendarIcon } from '../components/Icons';
 
-const HomePage = () => {
+import { Card } from '../../components/Card';
+import {CalendarIcon} from '../../components/Icons'
+
+export const HomePage = () => {
     const calendarDays = ['S', 'M', 'T', 'W', 'T', 'F', 'S'];
     const calendarDates = Array.from({ length: 31 }, (_, i) => i + 1);
 
@@ -13,8 +13,8 @@ const HomePage = () => {
                 <Card>
                     <div className="flex items-center justify-between mb-4">
                         <div className="flex items-center space-x-2 text-gray-800">
-                           <CalendarIcon />
-                           <h2 className="font-bold text-lg">s Aug 17</h2>
+                            <CalendarIcon />
+                            <h2 className="font-bold text-lg">s Aug 17</h2>
                         </div>
                     </div>
                     <div className="grid grid-cols-7 gap-1 sm:gap-2 text-center text-sm">
@@ -28,10 +28,10 @@ const HomePage = () => {
                     </div>
                 </Card>
                 <Card>
-                    <h3 className="font-bold text-lg mb-4">Membros da Equipe</h3>
+                    <h3 className="font-bold text-lg mb-4">M</h3>
                     <ul className="space-y-4">
                         {['Marcus Lira', 'Zoe Lira', 'Elisa Lira', 'Lucas Lira'].map(name => (
-                             <li key={name} className="flex items-center justify-between text-sm">
+                            <li key={name} className="flex items-center justify-between text-sm">
                                 <div className="flex items-center">
                                     <div className="w-8 h-8 bg-gray-300 rounded-full mr-3 flex-shrink-0"></div>
                                     <span className="font-medium text-gray-700 truncate">{name}</span>
@@ -68,5 +68,3 @@ const HomePage = () => {
         </div>
     );
 };
-
-export default HomePage;

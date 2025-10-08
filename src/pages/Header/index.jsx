@@ -2,7 +2,7 @@ import React from 'react';
 import { useLocation } from 'react-router-dom';
 import { ChevronLeftIcon, SearchIcon, BellIcon } from './Icons';
 
-const Header = () => {
+export const Header = () => {
     const location = useLocation();
     
     const getPageTitle = () => {
@@ -44,5 +44,3 @@ const Header = () => {
         </header>
     );
 };
-
-export default Header;

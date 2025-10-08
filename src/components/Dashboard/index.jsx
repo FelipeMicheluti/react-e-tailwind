@@ -1,6 +1,8 @@
-const DashboardPage = () => (
+import { Card } from "../Card";
+
+export const DashboardPage = () => (
     <div className="p-4 sm:p-6 md:p-8 grid grid-cols-1 lg:grid-cols-4 gap-8">
-        {/* Filtros */}
+        
         <div className="lg:col-span-1">
             <Card>
                 <h3 className="font-bold text-lg mb-4">Filtros</h3>
@@ -26,7 +28,6 @@ const DashboardPage = () => (
             </Card>
         </div>
 
-        {/* Conteúdo Principal */}
         <div className="lg:col-span-3">
             <div className="flex flex-wrap items-center justify-between mb-4 gap-2">
                 <div className="flex rounded-md shadow-sm">
@@ -47,5 +48,3 @@ const DashboardPage = () => (
         </div>
     </div>
 );
-
-export default DashboardPage;
