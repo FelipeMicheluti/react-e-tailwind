@@ -21,7 +21,7 @@ export const DashboardPage = () => (
                         ))}
                     </div>
                     <div>
-                        <label htmlFor="range" className="font-semibold text-gray-700">Range Slider</label>
+                        <label htmlFor="range" className="font-semibold text-gray-700">R</label>
                         <input id="range" type="range" className="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer mt-2" />
                     </div>
                 </div>
@@ -41,7 +41,7 @@ export const DashboardPage = () => (
                     <Card key={index} className="text-center">
                         <div className="w-full h-40 bg-gray-200 rounded-md mb-4 mx-auto"></div>
                         <h4 className="font-bold">TAL</h4>
-                        <p className="text-sm text-gray-500">$0</p>
+                        <p className="text-sm text-gray-500">R$ 5,00</p>
                     </Card>
                 ))}
             </div>

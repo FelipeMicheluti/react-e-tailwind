@@ -2,7 +2,7 @@ import React from 'react';
 import { NavLink } from 'react-router-dom';
 import { HomeIcon, BarChartIcon, SettingsIcon } from './Icons';
 
-const NavItem = ({ to, children }) => (
+export const NavItem = ({ to, children }) => (
   <NavLink 
     to={to} 
     className={({ isActive }) => 
