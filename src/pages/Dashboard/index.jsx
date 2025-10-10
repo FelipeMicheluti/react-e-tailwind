@@ -1,7 +1,7 @@
 import React from 'react';
-import Card from '../components/Card';
+import { Card } from '../../components/Card';
 
-const DashboardPage = () => (
+export const DashboardPage = () => (
     <div className="p-4 sm:p-6 md:p-8 grid grid-cols-1 lg:grid-cols-4 gap-8">
         {/* Filtros */}
         <div className="lg:col-span-1">

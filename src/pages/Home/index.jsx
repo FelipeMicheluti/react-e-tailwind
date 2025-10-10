@@ -1,9 +1,10 @@
-import React from 'react';
-import Card from '../components/Card';
-import { HomeIcon } from '../components/Icons';
+import {React} from 'react';
+import { Card } from '../../components/Card';
+
+import { HomeIcon } from '../../components/Icons';
 import { Link } from 'react-router-dom';
 
-const HomePage = () => {
+export const HomePage = () => {
     return (
         <div className="p-4 sm:p-6 md:p-8">
             <Card>
@@ -11,7 +12,7 @@ const HomePage = () => {
                 <p className="text-gray-500 mb-6">Utilize o menu lateral para navegar entre as seções.</p>
                 <div className="space-y-6">
                     <div className="flex flex-col sm:flex-row items-start space-y-4 sm:space-y-0 sm:space-x-4">
-                        <div className="w-full sm:w-32 h-32 bg-gray-200 rounded-lg flex-shrink-0 flex items-center justify-center">
+                        <div className="w-full sm:w-32 h-32 bg-gray-300 rounded-lg flex-shrink-0 flex items-center justify-center">
                            <HomeIcon />
                         </div>
                         <div className="flex-grow">
@@ -27,5 +28,6 @@ const HomePage = () => {
                 </div>
             </Card>
         </div>
+    
     );
 };

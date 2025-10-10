@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import Card from '../components/Card';
+import { Card } from '../../components/Card';
 
 
 const scheduleData = [
@@ -10,7 +10,7 @@ const scheduleData = [
     { line: '201', from: 'Terminal', to: 'Jd. América', next: '15:40', frequency: '20min' },
 ];
 
-const BusSchedulePage = () => {
+export const BusSchedulePage = () => {
   const [search, setSearch] = useState('');
   const [results, setResults] = useState(scheduleData); 
   const [searched, setSearched] = useState(false);

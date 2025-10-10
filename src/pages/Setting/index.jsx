@@ -1,5 +1,6 @@
 import React from 'react';
-import Card from '../components/Card';
+import { Card } from '../../components/Card';
+
 
 export const SettingRow = ({ title, description, children }) => (
     <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between py-4 border-b gap-2">
@@ -28,7 +29,7 @@ const ToggleSwitch = ({ enabled, setEnabled }) => (
     </button>
 );
 
-const SettingsPage = () => {
+export const SettingsPage = () => {
     const [notificationsEnabled, setNotificationsEnabled] = React.useState(true);
     const [darkModeEnabled, setDarkModeEnabled] = React.useState(false);
 

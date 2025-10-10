@@ -1,8 +1,8 @@
-import React from 'react';
+import {React} from 'react';
 import { useLocation } from 'react-router-dom';
-import { ChevronLeftIcon, SearchIcon, BellIcon } from './Icons';
+import { ChevronLeftIcon, SearchIcon, BellIcon } from '../Icons';
 
-const Header = () => {
+export const Header = () => {
     const location = useLocation();
     
     const getPageTitle = () => {
@@ -16,7 +16,7 @@ const Header = () => {
     };
 
     return (
-        <header className="bg-white p-4 flex items-center justify-between border-b border-gray-200 sticky top-0 z-10">
+        <header className="bg-blue-300 p-4 flex items-center justify-between border-b border-gray-200 sticky top-0 z-10">
             <div className="flex items-center">
                 <button className="text-gray-500 hover:text-gray-800 mr-4">
                     <ChevronLeftIcon />

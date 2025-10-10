@@ -1,12 +1,12 @@
-import React from 'react';
+import { React } from 'react'
 import { Routes, Route } from 'react-router-dom';
 
-import Sidebar from './components/Sidebar';
-import Header from './components/Header';
-import HomePage from './pages/HomePage';
-import DashboardPage from './pages/DashboardPage';
-import BusSchedulePage from './pages/BusSchedulePage';
-import SettingsPage from './pages/SettingsPage';
+import { Sidebar } from './components/Sidebar';
+import { Header } from './components/Header';
+import { HomePage } from './pages/Home';
+import { DashboardPage } from './pages/Dashboard';
+import { BusSchedulePage } from './pages/BusSchedulePage';
+import { SettingsPage } from './pages/Setting';
 
 export default function App() {
   return (
