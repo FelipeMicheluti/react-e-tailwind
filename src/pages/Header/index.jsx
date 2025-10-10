@@ -2,13 +2,14 @@ import React from 'react';
 import { useLocation } from 'react-router-dom';
 import { ChevronLeftIcon, SearchIcon, BellIcon } from './Icons';
 
-export const Header = () => {
+const Header = () => {
     const location = useLocation();
     
     const getPageTitle = () => {
         switch(location.pathname) {
-            case '/': return 'Início';
-            case '/dashboard': return 'Dashboard';
+            case '/': return 'Painel Principal';
+            case '/dashboard': return 'Dashboard de Dados';
+            case '/horarios': return 'Horários de Ônibus';
             case '/settings': return 'Configurações';
             default: return 'Página';
         }
@@ -30,12 +31,12 @@ export const Header = () => {
                     <input 
                         type="text" 
                         placeholder="Pesquisar..." 
-                        className="bg-gray-100 w-full pl-10 pr-4 py-2 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-red-400" 
+                        className="bg-gray-100 w-full pl-10 pr-4 py-2 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" 
                     />
                 </div>
                 <button className="text-gray-500 hover:text-gray-800 relative p-2 rounded-full hover:bg-gray-100">
                     <BellIcon />
-                    <span className="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span>
+                    <span className="absolute top-1 right-1 w-2 h-2 bg-blue-600 rounded-full"></span>
                 </button>
                 <div className="w-10 h-10 bg-gray-300 rounded-full cursor-pointer flex-shrink-0">
                     {/* Imagem do usuário aqui */}
